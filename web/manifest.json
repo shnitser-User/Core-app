@@ -1,0 +1,9 @@
+{
+  "name": "SHNIT",
+  "short_name": "SHNIT",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#673AB7",
+  "description": "SHNIT Flutter application."
+}
