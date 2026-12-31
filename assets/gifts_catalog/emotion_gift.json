@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "2.0.0",
+  "categoryId": "emotion_gift",
+  "title": "Емоції та Сяйво",
+  "currency": "SHNIT",
+  "gifts": [
+    {
+      "giftKey": "neon_rose",
+      "kind": "neonRose",
+      "codePrefix": "SHN-ROSE",
+      "title": "Неоновий Бутон SHNIT",
+      "description": "Витончений віртуальний подарунок SHNIT: троянда на темному фоні #0E0E12 із пульсуючим неоново-рожевим контуром.",
+      "rarity": "common",
+      "price": 200,
+      "currency": "SHNIT",
+      "tier": "budget",
+      "category": "emotion_gift"
+    },
+    {
+      "giftKey": "sweet_cupid_arrow",
+      "kind": "sweetCupidArrow",
+      "codePrefix": "SHN-ARRO",
+      "title": "Стріла Імпульсу",
+      "description": "Емоційний подарунок SHNIT: магічна стріла з неоновим рожевим серцем, що розсипається теплими іскрами.",
+      "rarity": "common",
+      "price": 350,
+      "currency": "SHNIT",
+      "tier": "budget",
+      "category": "emotion_gift"
+    },
+    {
+      "giftKey": "cyber_heart",
+      "kind": "cyberHeart",
+      "codePrefix": "SHN-HERT",
+      "title": "Кібер-Пульс Серця",
+      "description": "Емоційний подарунок SHNIT: геометричне кібер-серце з ритмічним неоновим пульсом.",
+      "rarity": "rare",
+      "price": 600,
+      "currency": "SHNIT",
+      "tier": "standard",
+      "category": "emotion_gift"
+    },
+    {
+      "giftKey": "eternal_love_lock",
+      "kind": "eternalLoveLock",
+      "codePrefix": "SHN-LOCK",
+      "title": "Золотий Замок Зв'язку",
+      "description": "Романтичний подарунок SHNIT: сяючий золотий замок із серцем, що символізує вірність.",
+      "rarity": "rare",
+      "price": 750,
+      "currency": "SHNIT",
+      "tier": "standard",
+      "category": "emotion_gift"
+    },
+    {
+      "giftKey": "crystal_lotus",
+      "kind": "crystalLotus",
+      "codePrefix": "SHN-LOTS",
+      "title": "Кришталевий Дзен",
+      "description": "Подарунок гармонії SHNIT: кришталевий лотос, що розквітає на темному фоні з перламутровим сяйвом.",
+      "rarity": "epic",
+      "price": 900,
+      "currency": "SHNIT",
+      "tier": "standard",
+      "category": "emotion_gift"
+    },
+    {
+      "giftKey": "angel_wing_embrace",
+      "kind": "wingEmbraceEmotion",
+      "codePrefix": "SHN-WING",
+      "title": "Небесні Крила SHNIT",
+      "description": "Ексклюзивний подарунок-реакція SHNIT: витончений ангел із великими крилами, що огортають теплом та підтримкою.",
+      "rarity": "legendary",
+      "price": 25000,
+      "currency": "SHNIT",
+      "tier": "exclusive",
+      "category": "emotion_gift"
+    }
+  ]
+}
