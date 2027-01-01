@@ -1,0 +1,12 @@
+workflows:
+  android-debug:
+    scripts:
+      - name: Download Gradle wrapper
+        script: |
+          mkdir -p gradle/wrapper
+          wget -q https://services.gradle.org/distributions/gradle-8.7-bin.zip -O gradle-bin.zip
+          unzip -q gradle-bin.zip gradle-8.7/lib/gradle-wrapper-*.jar -d /tmp/gw
+          cp /tmp/gw/gradle-8.7/lib/gradle-wrapper-*.jar gradle/wrapper/gradle-wrapper.jar
+          rm -rf gradle-bin.zip /tmp/gw
+      - name: Build
+        script: ./gradlew assembleDebug
