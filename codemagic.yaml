@@ -1,7 +1,6 @@
 workflows:
   android-aab:
     name: Build Android AAB
-    instance_type: linux_x2
     scripts:
       - name: Build Android App Bundle
         script: |
